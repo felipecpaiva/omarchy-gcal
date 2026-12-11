@@ -40,7 +40,7 @@ Panel {
   readonly property string eventsCachePath: Quickshell.env("HOME") + "/.cache/omarchy-google-calendar/events.json"
   property var eventsCache: ({ events: [], lastSyncUtc: null, lastError: null, error: "missing" })
   readonly property var agendaEvents: Model.eventsOnDay(eventsCache.events, root.selectedDay)
-  readonly property bool agendaStale: Model.isCacheStale(eventsCache.lastSyncUtc, root.today, 5)
+  readonly property bool agendaStale: Model.isCacheStale(eventsCache.lastSyncUtc, root.today, 30)
   // Same computation BarWidget.qml uses for the bar badge — the panel's own
   // quick-reference line at the top just needs the label text alongside it.
   readonly property var nextEvent: Model.nextUpcomingEvent(eventsCache.events, root.today)
