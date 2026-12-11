@@ -61,7 +61,7 @@ Panel {
     onLoadFailed: root.eventsCache = Model.parseEventsCache(null)
   }
 
-  // The service unit does the same `--refresh` on the 5-min timer; this is
+  // The service unit does the same `--refresh` on the 30-min timer; this is
   // the same job run early on request, not a second sync engine.
   Process {
     id: refreshProcess

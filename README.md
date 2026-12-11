@@ -45,7 +45,7 @@ cd omarchy-gcal
 1. install the 4 prerequisite packages if you don't already have them ([docs/prerequisites.md](docs/prerequisites.md))
 2. check for a linked Google account, and open Settings → Online Accounts if you don't have one yet ([docs/link-google-account.md](docs/link-google-account.md))
 3. let you pick which calendars show on the bar (most accounts have dozens; you probably want 4 or 5)
-4. install the plugin and a background sync timer (every 5 minutes)
+4. install the plugin and a background sync timer (every 30 minutes; the refresh button syncs right away)
 5. swap the bar over from the stock clock to this one
 
 Re-run `install.sh` any time — it's idempotent.
