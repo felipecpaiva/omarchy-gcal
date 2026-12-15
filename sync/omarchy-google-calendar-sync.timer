@@ -3,7 +3,8 @@ Description=Periodically sync Google Calendar events for the omarchy-gcal bar wi
 
 [Timer]
 OnBootSec=1min
-OnUnitActiveSec=5min
+# Each sync grows goa-daemon memory (a GNOME bug), so sync every 30 min; the panel refresh button still syncs on demand.
+OnUnitActiveSec=30min
 Persistent=true
 
 [Install]
